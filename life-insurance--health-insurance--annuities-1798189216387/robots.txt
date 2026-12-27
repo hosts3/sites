@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://presidiolegacy.com/sitemap.xml
